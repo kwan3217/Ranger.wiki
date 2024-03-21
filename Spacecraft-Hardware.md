@@ -27,7 +27,7 @@ Once the shutter closes, no more light hits the target. It stops conducting, all
 
 Once the image is in place, if we were to use a voltmeter with one end connected to 0V and the other probe poked on the back side of the plate, we would see a positive voltage which depended on the amount of light that hit the target.
 
-Instead, we sweep an electron beam over it. As noted above, this beam is conductive (in the same way that water is wet) so it completes a circuit. Current will flow through the beam depending on the voltage on the back. This current flow will start to re-charge the capacitors since the positively-charged areas represent a deficiency in electrons that the electrons in the beam are happy to fill. We then measure the current by measuring the voltage across a load resistor in this path.
+Instead, we sweep an electron beam over it. As noted above, this beam is conductive (in the same way that water allows water flow) so it completes a circuit. Current will flow through the beam depending on the voltage on the back. This current flow will start to re-charge the capacitors since the positively-charged areas represent a deficiency in electrons that the electrons in the beam are happy to fill. We then measure the current by measuring the voltage across a load resistor in this path.
 
 ![](https://electronics-club.com/wp-content/uploads/2019/10/Schematic-representation-of-a-Vidicon-target-area.jpg)
 
