@@ -64,6 +64,8 @@ Each camera was exposed for 5ms (controlled by the mechanical shutter), read out
 
 The 11x11mm area was scanned with a square raster pattern with 1150 scan lines. This by itself seems amazing, as it implies a scan spacing of less than 10um (more than 100 lines/mm). Scan spacing can be done arbitrarily small, but in order to be meaningful, the spot size and charge image resolution would have to be similar. The image was scanned at 450 lines per second, giving a total readout time of almost exactly 2.555s. At 450 lines per second, each line takes 2.22ms to scan. If the along-line resolution was as good as the line resolution, the signal would have 1150 "pixels" per line, of which each one would take 1.932us, or a "pixel" rate of 517500 Hz. That is a good order-of-magniutde of the signal bandwidth which is needed to carry the signal.
 
+The 25mm focal-length A camera has a 
+
 ## P Channel
 The point of the P channel is to get one last image as close to the ground as possible. On the F channel, the last image is taken within 2.56s, but the transmission of that image is cut off by impact. The last *complete* image is taken between 2.56s and 5.12s before impact. The spacecraft is moving at near lunar escape velocity, but not completely vertically. In any case, the altitude is decreasing by about 2km/s, meaning that the last complete F image is taken between 5 and 10km altitude. This was not considered close enough.
 
